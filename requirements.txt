@@ -1,0 +1,2 @@
+# No runtime dependencies — pure Python 3.8+ stdlib only.
+# This file is kept for tooling compatibility (pip-tools, Dependabot, etc.)
